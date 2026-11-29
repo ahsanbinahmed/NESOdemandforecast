@@ -4,6 +4,14 @@ A fixed adjustment to NESO's day-ahead national demand forecast, evaluated again
 
 Developed by **Ahsan bin Ahmed** as part of an energy forecasting portfolio.
 
+## Latest prospective results — 29 November 2026
+
+For **23–29 November**, the fixed correction reduced MAE by **21.98%** on **28 matched half-hours**: **323.29 MW**, compared with NESO's **414.36 MW**. Bias was **+263.10 MW**, compared with **+388.14 MW** for NESO.
+
+Across all **eight scored nights, 22–29 November**, MAE was **292.13 MW** versus **379.78 MW** for NESO (**23.08% lower**); bias was **+231.80 MW** versus **+356.84 MW**. The correction improved nightly MAE on seven of eight nights, but worsened it on 29 November. This remains a short prospective sample.
+
+[Full weekly and cumulative results](reports/prospective-2026-11-29.md) · [Daily public summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
+
 ## Historical evaluation through 18 November 2026
 
 | Forecast | Matched half-hours | MAE MW | Bias MW |
