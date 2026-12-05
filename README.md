@@ -4,13 +4,31 @@ A fixed adjustment to NESO's day-ahead national demand forecast, evaluated again
 
 Developed by **Ahsan bin Ahmed** as part of an energy forecasting portfolio.
 
-## Latest prospective results — 29 November 2026
+## Latest prospective results — 5 December 2026
 
-For **23–29 November**, the fixed correction reduced MAE by **21.98%** on **28 matched half-hours**: **323.29 MW**, compared with NESO's **414.36 MW**. Bias was **+263.10 MW**, compared with **+388.14 MW** for NESO.
+### Current week: 30 November–5 December (partial)
 
-Across all **eight scored nights, 22–29 November**, MAE was **292.13 MW** versus **379.78 MW** for NESO (**23.08% lower**); bias was **+231.80 MW** versus **+356.84 MW**. The correction improved nightly MAE on seven of eight nights, but worsened it on 29 November. This remains a short prospective sample.
+Six nights, 24 matched half-hours. Sunday is not yet scored.
 
-[Full weekly and cumulative results](reports/prospective-2026-11-29.md) · [Daily public summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
+| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
+|---|---:|---:|---:|---:|
+| NESO original | 24 | 548.71 | -98.12 | +0.00% |
+| Demand Correction | 24 | 574.80 | -223.17 | -4.76% |
+| Demand Lab | 24 | 536.74 | +140.01 | +2.18% |
+
+### Cumulative prospective results: 22 November–5 December
+
+14 nights, 56 matched half-hours, no missing dates.
+
+| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
+|---|---:|---:|---:|---:|
+| NESO original | 56 | 452.18 | +161.86 | +0.00% |
+| Demand Correction | 56 | 413.28 | +36.82 | +8.60% |
+| Demand Lab | 56 | 483.27 | +124.59 | -6.88% |
+
+Demand Correction has the lowest MAE over the cumulative sample. Demand Lab has lower absolute bias than NESO but higher MAE; lower bias does not guarantee smaller misses. The operational model remains `november-2026-frozen-v1`, with no retuning in this update. Historical development backtests and prospective scores remain separate.
+
+[Full report and evidence limitations](reports/prospective-2026-12-05.md) · [Daily summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
 
 ## Historical evaluation through 18 November 2026
 
