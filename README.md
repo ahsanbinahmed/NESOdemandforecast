@@ -4,31 +4,41 @@ A fixed adjustment to NESO's day-ahead national demand forecast, evaluated again
 
 Developed by **Ahsan bin Ahmed** as part of an energy forecasting portfolio.
 
-## Latest prospective results — 11 December 2026
+## Latest prospective results — 14 December 2026
 
-### Current week: 7–11 December (partial)
+### Completed week: 7–13 December
 
-Five nights, 20 matched half-hours. Saturday and Sunday are not yet scored.
-
-| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
-|---|---:|---:|---:|---:|
-| NESO original | 20 | 292.85 | -3.15 | +0.00% |
-| Demand Correction | 20 | 313.29 | -128.19 | -6.98% |
-| Demand Lab | 20 | 384.05 | -127.47 | -31.14% |
-
-### Cumulative prospective results: 22 November–11 December
-
-20 nights, 80 matched half-hours, no missing dates.
+Seven nights, 28 matched half-hours.
 
 | Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
 |---|---:|---:|---:|---:|
-| NESO original | 80 | 405.77 | +102.05 | +0.00% |
-| Demand Correction | 80 | 386.85 | -22.99 | +4.66% |
-| Demand Lab | 80 | 437.52 | +57.08 | -7.82% |
+| NESO original | 28 | 293.25 | +37.96 | +0.00% |
+| Demand Correction | 28 | 307.85 | -87.08 | -4.98% |
+| Demand Lab | 28 | 695.13 | -149.45 | -137.04% |
 
-Demand Correction has the lowest MAE over the cumulative sample. Demand Lab has lower absolute bias than NESO but higher MAE; lower bias does not guarantee smaller misses. The operational model remains `november-2026-frozen-v1`, with no retuning in this update. Historical development backtests and prospective scores remain separate.
+### Cumulative prospective results: 22 November–14 December
 
-[Full report and evidence limitations](reports/prospective-2026-12-11.md) · [Daily summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
+23 nights, 92 matched half-hours; four intervals per night with no missing dates.
+
+| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
+|---|---:|---:|---:|---:|
+| NESO original | 92 | 387.74 | +91.67 | +0.00% |
+| Demand Correction | 92 | 376.72 | -33.37 | +2.84% |
+| Demand Lab | 92 | 522.68 | +17.71 | -34.80% |
+
+### New week: 14 December only
+
+One night, four half-hours; this is not a completed week.
+
+| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
+|---|---:|---:|---:|---:|
+| NESO original | 4 | 214.00 | -214.00 | +0.00% |
+| Demand Correction | 4 | 339.04 | -339.04 | -58.43% |
+| Demand Lab | 4 | 325.56 | -325.56 | -52.13% |
+
+NESO has the lowest MAE for the completed week. Demand Lab nightly MAE reached 1,268.39 MW on 12 December and 1,677.24 MW on 13 December, versus NESO MAE of 435.00 MW and 153.50 MW respectively. The causes of these misses have not yet been established. Cumulative Demand Lab bias is close to zero, but its MAE is higher than NESO: opposing errors cancel in bias. The model remains `november-2026-frozen-v1`, with no retuning in this update. Historical development backtests remain separate from prospective results.
+
+[Full report and evidence limitations](reports/prospective-2026-12-14.md) · [Daily summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
 
 ## Historical evaluation through 18 November 2026
 
